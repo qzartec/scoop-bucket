@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/qzartec/quasar/releases/download/v6.34.0.1/QUASAR-6.34.0.1-win64.zip",
-            "hash": "cdb852c5ba386f7f2795a3fa5769f903e164e7d7cd0d843d7bd10fe77a2b4cc5"
+            "hash": "90c8ba6ca2577452e71e3956c522c5d294e7b46af62d704de9026dd3ebb96d61"
         }
     },
     "bin": [
